@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Women Empowerment Emblem">
+  <defs>
+    <linearGradient id="we-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E66A9A"/>
+      <stop offset="100%" stop-color="#FF8FB8"/>
+    </linearGradient>
+    <linearGradient id="we-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16A765"/>
+      <stop offset="100%" stop-color="#2AD084"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#111111" stroke="#292929" stroke-width="2"/>
+  <circle cx="32" cy="24" r="12" fill="none" stroke="url(#we-grad)" stroke-width="4"/>
+  <path d="M32 36V52M24 44H40" stroke="url(#we-grad)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 15C34.5 19.5 34.5 23 32 27C29.5 23 29.5 19.5 32 15Z" fill="url(#we-green)"/>
+</svg>
